@@ -1,5 +1,14 @@
 Many games will work out of the box, but some are more tricky. Things that frequently cause issues with Wine are 3rd party launchers, anti-cheats, and online services. Some of these games have workarounds, and some do not.
 
+## Counter-Strike 2
+- Create a new Windows 10 bottle
+- Install in Steam as normal
+- Right-click > Properties...
+- Add `-nojoy` as launch option
+  > **Note**\
+  > This WILL disable controller input, but improves the FPS from 10 -> 100
+- Start CS2 from Steam as normal
+
 ## Elden Ring
 - Create a new Windows 10 bottle
 - Install in Steam as normal
