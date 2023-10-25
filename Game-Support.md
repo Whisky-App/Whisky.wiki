@@ -1,5 +1,16 @@
 Many games will work out of the box, but some are more tricky. Things that frequently cause issues with Wine are 3rd party launchers, anti-cheats, and online services. Some of these games have workarounds, and some do not.
 
+## Cities: Skylines 2
+- Create a new Windows 10 bottle
+- Install in Steam as normal
+- Go back to Whisky, and press File > Kill All Bottles
+- On your bottle click `Winetricks...`
+- Run the following command\
+  `dotnet48 win10`
+  > **Note**\
+  > This WILL require user interaction and will likely take a rather long time to complete
+- Start Cities: Skylines 2 from Steam as normal
+
 ## Counter-Strike 2
 - Create a new Windows 10 bottle
 - Install in Steam as normal
