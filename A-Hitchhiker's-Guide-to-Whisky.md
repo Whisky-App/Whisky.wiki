@@ -20,12 +20,15 @@ Bottles are the bread and butter of Wine. Bottles are like little Windows filesy
 
 ## Installing your first program
 
-1. Click on the bottle you want to install your program into
-2. Press the `Run...` button in the bottom right
-3. Navigate to where you have your `exe` or `msi` file in Finder
-4. Select the file and press `Open`
+Programs are installed much like you would on a regular Windows machine.
 
-Whisky will then open and run the program. It may take a few seconds for the window to appear, so be patient :)
+1. Download the program you want to run, it should be the *Windows* version (`.exe` or `.msi`); 64-bit programs are preferable.
+2. Click on the bottle you want to install your program into
+3. Press the `Run...` button in the bottom right
+4. Navigate to where you downloaded your `.exe` or `.msi` file in Finder
+5. Select the file and press `Open`
+
+Whisky will then open and run the program. It may take a few seconds for the window to appear, so be patient.
 
 ## Configuring your bottle
 
