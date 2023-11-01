@@ -34,6 +34,10 @@ Whisky will then open and run the program. It may take a few seconds for the win
 
 In the `Config` menu of your bottle, you can adjust a number of parameters, including the Windows version and build the number of your bottle, enable and disable the Metal HUD, configure ESync, and open Wine's many configuration tools like the Control Panel, Registry Editor, and Wine Configuration dialogues.
 
+## When should I make a new bottle?
+
+The usual convention is to limit a bottle to one game, as dependencies and such can get messy with more installed in one place. If a game requires more extensive configuration to get working, it's usually a good idea to keep it contained. Overal, trust your judgment and separate where it feels right.
+
 ---
 
 ## Resolving common issues
