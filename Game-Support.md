@@ -1,6 +1,6 @@
 Many games will work out of the box, but some are more tricky. Things that frequently cause issues with Wine are 3rd party launchers, anti-cheats, and online services. Some of these games have workarounds, and some do not.
 
-## Cities: Skylines 2
+## Cities: Skylines 2 - NOT WORKING
 - Create a new Windows 10 bottle
 - Install in Steam as normal
 - Go back to Whisky, and press File > Kill All Bottles
@@ -29,7 +29,7 @@ Many games will work out of the box, but some are more tricky. Things that frequ
   > This will disable online play features
 - Start Elden Ring from Steam as normal
 
-## Diablo IV
+## Diablo IV - Battle.net Version
 - Create a new Windows 10 bottle
 - Go to Config
   - Change Windows Version to 19042 (Make sure to press enter to submit the change)
