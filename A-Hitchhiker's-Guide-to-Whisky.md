@@ -47,6 +47,16 @@ Several things can lead to a program not working. The most common reasons are li
 |My DirectX 9 game has graphical issues, or doesn't work at all.|DirectX 9 games are handled through Wine's own `wined3d`. Whisky focuses on modern titles using DX11 or 12, and you may run into issues with DX9 games in Whisky. CrossOver is a better choice in this scenario, as it runs on Wine 8 instead of Wine 7, and has a more up-to-date version of `wined3d`. If you're not sure what Graphics API your game is using, you can check on the [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Home).|
 |My game crashes out of the box, or complains about missing dependencies.|Make sure to check Wine's [AppDB](https://appdb.winehq.org/) and [ProtonDB](https://www.protondb.com/), which can often provide information on the necessary workarounds or Winetricks you need to use to get your game running. If you can't find anything or you are unable to make it work, make an issue.|
 
+## What's where?
+
+|Item|Location|
+|----|--------|
+|GPTK|`~/Library/Application Support/com.isaacmarovitz.Whisky/Libraries`|
+|Bottles|`~/Library/Containers/com.isaacmarovitz.Whisky/Bottles`|
+|Logs|`~/Library/Logs/com.isaacmarovitz.Whisky`|
+|WhiskyCMD|`/usr/local/bin/whisky`|
+
+---
 ## Whisky or CrossOver?
 
 There are a lot of questions about which is better, here's an easy chart:
