@@ -22,7 +22,7 @@ Bottles are the bread and butter of Wine. Bottles are like little Windows filesy
 
 Programs are installed much like you would on a regular Windows machine.
 
-1. Download the program you want to run. It should be the *Windows* version (`.exe` or `.msi`); 64-bit programs are preferable.
+1. Download the program you want to run. It should be the *Windows* version (`.exe` or `.msi`); 64-bit programs are preferable
 2. Click on the bottle you want to install your program into
 3. Press the `Run...` button in the bottom right
 4. Navigate to where you downloaded your `.exe` or `.msi` file in Finder
