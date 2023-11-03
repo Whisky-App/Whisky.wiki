@@ -33,7 +33,7 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Create a new Windows 10 bottle
 - Go to Config
   - Change Windows Version to 19042 (Make sure to press enter to submit the change)
-  - Enable ESync
+  - Change Enhanced Sync mode to `ESync`
 - Install Battle.net
 - On the Battle.net login screen, press the cog icon in the top right. Click on `Advanced`, and disable `Use hardware acceleration when available`
 - Go back to Whisky. Click on `File` > `Kill All Bottles`
