@@ -1,6 +1,6 @@
 Many games will work out of the box, but some are more tricky. Things that frequently cause issues with Wine are 3rd party launchers, anti-cheats, and online services. Some of these games have workarounds, and some do not.
 
-## Cities: Skylines 2 - NOT WORKING
+## Cities: Skylines 2
 - Create a new Windows 10 bottle
 - Install in Steam as normal
 - Go back to Whisky, and press File > Kill All Bottles
@@ -9,6 +9,9 @@ Many games will work out of the box, but some are more tricky. Things that frequ
   `dotnet48 win10`
   > **Note**\
   > This WILL require user interaction and will likely take a rather long time to complete
+- Change value in `cohtml_Unity3DPlugin.dll` at offset `0xBC0E` from `0x0F84` -> `0x0F85` using a hex editor of your choice.
+  > **Note**\
+  > If the value at this offset has changed, please wait for the instructions to be updated accordingly.
 - Start Cities: Skylines 2 from Steam as normal
 
 ## Counter-Strike 2
