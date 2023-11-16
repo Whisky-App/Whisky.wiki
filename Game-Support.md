@@ -9,6 +9,7 @@ Many games will work out of the box, but some are more tricky. Things that frequ
   `dotnet48 win10`
   > **Note**\
   > This WILL require user interaction and will likely take a rather long time to complete
+- Find `Bottle/drive_c/Program Files (x86)/Steam/steamapps/common/Cities Skylines II/Cities2_Data/Plugins/x86_64/cohtml_Unity3DPlugin.dll`
 - Change value in `cohtml_Unity3DPlugin.dll` at offset `0xBC0E` from `0x0F84` -> `0x0F85` using a hex editor of your choice.
   > **Note**\
   > If the value at this offset has changed, please wait for the instructions to be updated accordingly.
