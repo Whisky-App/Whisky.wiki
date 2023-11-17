@@ -1,5 +1,10 @@
 Many games will work out of the box, but some are more tricky. Things that frequently cause issues with Wine are 3rd party launchers, anti-cheats, and online services. Some of these games have workarounds, and some do not.
 
+## Honaki: Star Rail
+- Create a new Window 10 bottle
+- Install Honkai: Star Rail as normal
+- `Rm9sbG93IHRoZSBpbnN0cnVjdGlvbnMgYXQ6IGh0dHBzOi8vY29kZWJlcmcub3JnL21rcnN5bTEvamFkZWl0ZQ==`
+
 ## Genshin Impact
 - Create a new Windows 10 bottle
   > **Note**\
