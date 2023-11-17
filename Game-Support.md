@@ -1,5 +1,12 @@
 Many games will work out of the box, but some are more tricky. Things that frequently cause issues with Wine are 3rd party launchers, anti-cheats, and online services. Some of these games have workarounds, and some do not.
 
+## Genshin Impact
+- Create a new Windows 10 bottle
+  > **Note**\
+  > It is recommended to use specific launchers to make the patching process easier (Yaagl).
+- Install Genshin Impact as normal
+- `Rm9sbG93IHRoZSBpbnN0cnVjdGlvbnMgYXQ6IGh0dHBzOi8vbm90YWJ1Zy5vcmcvS3JvY2svZGF3bg==`
+
 ## Cities: Skylines 2
 - Create a new Windows 10 bottle
 - Install in Steam as normal
