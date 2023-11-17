@@ -1,17 +1,5 @@
 Many games will work out of the box, but some are more tricky. Things that frequently cause issues with Wine are 3rd party launchers, anti-cheats, and online services. Some of these games have workarounds, and some do not.
 
-## Honaki: Star Rail
-- Create a new Window 10 bottle
-- Install Honkai: Star Rail as normal
-- `Rm9sbG93IHRoZSBpbnN0cnVjdGlvbnMgYXQ6IGh0dHBzOi8vY29kZWJlcmcub3JnL21rcnN5bTEvamFkZWl0ZQ==`
-
-## Genshin Impact
-- Create a new Windows 10 bottle
-  > **Note**\
-  > It is recommended to use specific launchers to make the patching process easier.
-- Install Genshin Impact as normal
-- `Rm9sbG93IHRoZSBpbnN0cnVjdGlvbnMgYXQ6IGh0dHBzOi8vbm90YWJ1Zy5vcmcvS3JvY2svZGF3bg==`
-
 ## Cities: Skylines 2
 - Create a new Windows 10 bottle
 - Install in Steam as normal
@@ -98,3 +86,16 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Run Elite Dangerous *from Steam*.
   > **Warning**\
   > You will be unable to log in if you do not launch from Steam
+
+
+## Anime Game: Transportation Edition
+- Create a new Window 10 bottle
+- Install anime game as normal
+- `Rm9sbG93IHRoZSBpbnN0cnVjdGlvbnMgYXQ6IGh0dHBzOi8vY29kZWJlcmcub3JnL21rcnN5bTEvamFkZWl0ZQ==`
+
+## Anime Game
+- Create a new Windows 10 bottle
+  > **Note**\
+  > It is recommended to use specific launchers to make the patching process easier.
+- Install anime game as normal
+- `Rm9sbG93IHRoZSBpbnN0cnVjdGlvbnMgYXQ6IGh0dHBzOi8vbm90YWJ1Zy5vcmcvS3JvY2svZGF3bg==`
