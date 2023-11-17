@@ -8,7 +8,7 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 ## Genshin Impact
 - Create a new Windows 10 bottle
   > **Note**\
-  > It is recommended to use specific launchers to make the patching process easier (Yaagl).
+  > It is recommended to use specific launchers to make the patching process easier.
 - Install Genshin Impact as normal
 - `Rm9sbG93IHRoZSBpbnN0cnVjdGlvbnMgYXQ6IGh0dHBzOi8vbm90YWJ1Zy5vcmcvS3JvY2svZGF3bg==`
 
