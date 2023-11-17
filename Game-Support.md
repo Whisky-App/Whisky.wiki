@@ -14,6 +14,9 @@ Many games will work out of the box, but some are more tricky. Things that frequ
   > **Note**\
   > If the value at this offset has changed, please wait for the instructions to be updated accordingly.
 - Start Cities: Skylines 2 from Steam as normal
+  > **Warning**
+  > - Tabbing out will cause the game to become unresponsive and require it to be restarted. Do **not** change window focus while playing.
+  > - Subsequent launches may fail to open the Paradox Launcher. This can be resolved temporarily by deleting the `Paradox Interactive` folder in `Program Files`. Reinstalling the launcher may also be required.
 
 ## Counter-Strike 2
 - Create a new Windows 10 bottle
