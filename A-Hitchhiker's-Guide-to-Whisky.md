@@ -69,7 +69,7 @@ There are a lot of questions about which is better, here's an easy chart:
 |-------|------|---------|
 |Entirely Open-Source|✅|❌|
 |Free Updates Forever|✅|❌|
-|MSync|✅|❌|
+|MSync|✅|✅|
 |ESync|✅|✅|
 |DirectX 12 Support|✅|✅|
 |Automated Installation|❌|✅|
