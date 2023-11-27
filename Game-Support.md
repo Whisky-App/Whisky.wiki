@@ -5,14 +5,11 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Install in Steam as normal
 - Go back to Whisky, and press File > Kill All Bottles
 - On your bottle click `Winetricks...`
-- Run the following command\
+- Install the following tricks in the following order\
   `dotnet48 win10`
   > **Note**\
   > This WILL require user interaction and will likely take a rather long time to complete
-- Find `Bottle/drive_c/Program Files (x86)/Steam/steamapps/common/Cities Skylines II/Cities2_Data/Plugins/x86_64/cohtml_Unity3DPlugin.dll`
-- Change value in `cohtml_Unity3DPlugin.dll` at offset `0xBC0E` from `0x0F84` -> `0x0F85` using a hex editor of your choice.
-  > **Note**\
-  > If the value at this offset has changed, please wait for the instructions to be updated accordingly.
+- Follow the instructions to patch your game here: https://github.com/manolz1/cities2-gptk-fix
 - Start Cities: Skylines 2 from Steam as normal
   > **Warning**
   > - Tabbing out will cause the game to become unresponsive and require it to be restarted. Do **not** change window focus while playing.
@@ -40,7 +37,6 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Create a new Windows 10 bottle
 - Go to Config
   - Change Windows Version to 19042 (Make sure to press enter to submit the change)
-  - Change Enhanced Sync mode to `ESync`
 - Install Battle.net
 - On the Battle.net login screen, press the cog icon in the top right. Click on `Advanced`, and disable `Use hardware acceleration when available`
 - Go back to Whisky. Click on `File` > `Kill All Bottles`
@@ -68,7 +64,7 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - In Whisky, find `SkyrimSELauncher.exe` in the Program list and press `Show in Finder`
 - Rename `SkyrimSELauncher.exe` to something else, and rename `SkyrimSE.exe` to `SkyrimSELauncher.exe`
 - On your bottle click `Winetricks...`
-- Run the following command\
+- Install the following tricks in the following order\
   `dotnet48 vcrun2019 dxvk1103 d3dx11_43 d3dcompiler_43 d3dcompiler_47 faudio`
   > **Note**\
   > This WILL require user interaction and will likely take a rather long time to complete
@@ -77,7 +73,7 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 ## Elite Dangerous - NOT WORKING
 - Create a new Windows 10 bottle
 - On your bottle click `Winetricks...`
-- Run the following command\
+- Install the following tricks in the following order\
   `arial corefonts cjkfonts vcrun2019 d3dcompiler_43 d3dcompiler_47 d3dx9 ie8 dotnet452 win10`
   > **Note**\
   > This WILL require user interaction and will likely take a rather long time to complete
