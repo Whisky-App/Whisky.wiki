@@ -81,19 +81,14 @@ Many games will work out of the box, but some are more tricky. Things that frequ
   > This WILL require user interaction and will likely take a rather long time to complete
 - Start Skyrim from Steam as normal
 
-## Elite Dangerous - NOT WORKING
+## Elite Dangerous
 - Create a new Windows 10 bottle
-- On your bottle click `Winetricks...`
-- Install the following tricks in the following order\
-  `arial corefonts cjkfonts vcrun2019 d3dcompiler_43 d3dcompiler_47 d3dx9 ie8 dotnet452 win10`
-  > **Note**\
-  > This WILL require user interaction and will likely take a rather long time to complete
 - Install Steam
 - Install Elite Dangerous
-- Run Elite Dangerous *from Steam*.
-  > **Warning**\
-  > You will be unable to log in if you do not launch from Steam
-
+- Follow setup instructions here: https://github.com/rfvgyhn/min-ed-launcher#steam
+- Modify `gamesettings.json` in `users/crossover/AppData/Local/min-ed-launcher` and add the following line\
+  `"gameStartDelay": 5,`
+- Run Elite Dangerous as normal
 
 ## Anime Game: Transportation Edition
 - Create a new Window 10 bottle
