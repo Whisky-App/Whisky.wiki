@@ -33,10 +33,21 @@ Many games will work out of the box, but some are more tricky. Things that frequ
   > This will disable online play features
 - Start Elden Ring from Steam as normal
 
+## Diablo IV - Steam Version
+- Create a new Windows 10 bottle
+- Go to Config
+  - Change Windows Version to 19042 (Make sure to press enter to submit the change)
+  - Change Enhanced Sync mode to `ESync`
+- Install in Steam as normal
+- Install Diablo IV as normal
+- Delete `dstorage.dll` at `Program Files(x86)/steam/steamapps/common/Diablo IV`
+- Start Diablo IV as normal
+
 ## Diablo IV - Battle.net Version
 - Create a new Windows 10 bottle
 - Go to Config
   - Change Windows Version to 19042 (Make sure to press enter to submit the change)
+  - Change Enhanced Sync mode to `ESync`
 - Install Battle.net
 - On the Battle.net login screen, press the cog icon in the top right. Click on `Advanced`, and disable `Use hardware acceleration when available`
 - Go back to Whisky. Click on `File` > `Kill All Bottles`
