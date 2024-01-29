@@ -1,5 +1,15 @@
 Many games will work out of the box, but some are more tricky. Things that frequently cause issues with Wine are 3rd party launchers, anti-cheats, and online services. Some of these games have workarounds, and some do not.
 
+## Palworld
+- Create a new Windows 10 bottle
+- Install in Steam as normal
+- Right-click > Properties...
+- Add `-dx12` as launch option
+- Start Palworld from Steam as normal
+
+> [!NOTE] 
+> Some small graphical issues remain, such as black eye shaders, however the game is fully playable.
+
 ## Cities: Skylines 2
 - Create a new Windows 10 bottle
 - Install in Steam as normal
@@ -7,21 +17,26 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - On your bottle click `Winetricks...`
 - Install the following tricks in the following order\
   `dotnet48 win10`
-  > **Note**\
-  > This WILL require user interaction and will likely take a rather long time to complete
+
+> [!NOTE]
+> This will require user interaction and will likely take a rather long time to complete
+
 - Follow the instructions to patch your game here: https://github.com/manolz1/cities2-gptk-fix
 - Start Cities: Skylines 2 from Steam as normal
-  > **Warning**
-  > - Tabbing out will cause the game to become unresponsive and require it to be restarted. Do **not** change window focus while playing.
-  > - Subsequent launches may fail to open the Paradox Launcher. This can be resolved temporarily by deleting the `Paradox Interactive` folder in `Program Files`. Reinstalling the launcher may also be required.
+
+> [!WARNING]
+> - Tabbing out will cause the game to become unresponsive and require it to be restarted. Do **not** change window focus while playing.
+> - Subsequent launches may fail to open the Paradox Launcher. This can be resolved temporarily by deleting the `Paradox Interactive` folder in `Program Files`. Reinstalling the launcher may also be required.
 
 ## Counter-Strike 2
 - Create a new Windows 10 bottle
 - Install in Steam as normal
 - Right-click > Properties...
 - Add `-nojoy` as launch option
-  > **Note**\
-  > This WILL disable controller input, but improves the FPS from 10 -> 100
+
+> [!IMPORTANT]
+> This will disable controller input, but improves the FPS from 10 -> 100
+
 - Start CS2 from Steam as normal
 
 ## Elden Ring
@@ -29,8 +44,10 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Install in Steam as normal
 - In Whisky, find `elden_ring.exe` in the Program list and press `Show in Finder`
 - Rename `start_protected_game.exe` to something else, and rename `elden_ring.exe` to `start_protected_game.exe`
-  > **Note**\
-  > This will disable online play features
+
+> [!IMPORTANT]
+> This will disable online play features
+
 - Start Elden Ring from Steam as normal
 
 ## Diablo IV - Steam Version
@@ -77,8 +94,10 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - On your bottle click `Winetricks...`
 - Install the following tricks in the following order\
   `dotnet48 vcrun2019 dxvk1103 d3dx11_43 d3dcompiler_43 d3dcompiler_47 faudio`
-  > **Note**\
-  > This WILL require user interaction and will likely take a rather long time to complete
+
+> [!NOTE]
+> This will require user interaction and will likely take a rather long time to complete
+
 - Start Skyrim from Steam as normal
 
 ## Elite Dangerous
@@ -97,7 +116,9 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 
 ## Anime Game
 - Create a new Windows 10 bottle
-  > **Note**\
-  > It is recommended to use specific launchers to make the patching process easier.
+
+> [!NOTE]
+> It is recommended to use specific launchers to make the patching process easier.
+
 - Install anime game as normal
 - `Rm9sbG93IHRoZSBpbnN0cnVjdGlvbnMgYXQ6IGh0dHBzOi8vbm90YWJ1Zy5vcmcvS3JvY2svZGF3bg==`
