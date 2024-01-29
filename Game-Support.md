@@ -1,7 +1,6 @@
 Many games will work out of the box, but some are more tricky. Things that frequently cause issues with Wine are 3rd party launchers, anti-cheats, and online services. Some of these games have workarounds, and some do not.
 
 ## Palworld
-- Create a new Windows 10 bottle
 - Install in Steam as normal
 - Right-click > Properties...
 - Add `-dx12` as launch option
@@ -11,7 +10,6 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 > Some small graphical issues remain, such as black eye shaders, however the game is fully playable.
 
 ## Cities: Skylines 2
-- Create a new Windows 10 bottle
 - Install in Steam as normal
 - Go back to Whisky, and press File > Kill All Bottles
 - On your bottle click `Winetricks...`
@@ -29,7 +27,6 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 > - Subsequent launches may fail to open the Paradox Launcher. This can be resolved temporarily by deleting the `Paradox Interactive` folder in `Program Files`. Reinstalling the launcher may also be required.
 
 ## Counter-Strike 2
-- Create a new Windows 10 bottle
 - Install in Steam as normal
 - Right-click > Properties...
 - Add `-nojoy` as launch option
@@ -40,7 +37,6 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Start CS2 from Steam as normal
 
 ## Elden Ring
-- Create a new Windows 10 bottle
 - Install in Steam as normal
 - In Whisky, find `elden_ring.exe` in the Program list and press `Show in Finder`
 - Rename `start_protected_game.exe` to something else, and rename `elden_ring.exe` to `start_protected_game.exe`
@@ -51,7 +47,6 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Start Elden Ring from Steam as normal
 
 ## Diablo IV - Steam Version
-- Create a new Windows 10 bottle
 - Go to Config
   - Change Windows Version to 19042 (Make sure to press enter to submit the change)
   - Change Enhanced Sync mode to `ESync`
@@ -61,7 +56,6 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Start Diablo IV as normal
 
 ## Diablo IV - Battle.net Version
-- Create a new Windows 10 bottle
 - Go to Config
   - Change Windows Version to 19042 (Make sure to press enter to submit the change)
   - Change Enhanced Sync mode to `ESync`
@@ -72,12 +66,10 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Login and install Diablo IV as normal
 
 ## Star Wars Jedi: Fallen Order
-- Create a new Windows 10 bottle
 - Install in Steam as normal
 - In Whisky, find `SwGame-Win64-Shipping.exe` in the Program list and run it
 
 ## Horizon Zero Dawn
-- Create a new Windows 10 Bottle
 - Install Horizon Zero Dawn as normal
 - On your bottle click `Config` then `Open Registry Editor`
 - Navigate to `HKEY_LOCAL_MACHINE > Hardware > Description > System > CentralProcessor > 0`
@@ -87,7 +79,6 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Start Horizon Zero Dawn as normal
 
 ## Skyrim SE
-- Create a new Windows 10 bottle
 - Install in Steam as normal
 - In Whisky, find `SkyrimSELauncher.exe` in the Program list and press `Show in Finder`
 - Rename `SkyrimSELauncher.exe` to something else, and rename `SkyrimSE.exe` to `SkyrimSELauncher.exe`
@@ -101,7 +92,6 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Start Skyrim from Steam as normal
 
 ## Elite Dangerous
-- Create a new Windows 10 bottle
 - Install Steam
 - Install Elite Dangerous
 - Follow setup instructions here: https://github.com/rfvgyhn/min-ed-launcher#steam
@@ -110,13 +100,10 @@ Many games will work out of the box, but some are more tricky. Things that frequ
 - Run Elite Dangerous as normal
 
 ## Anime Game: Transportation Edition
-- Create a new Window 10 bottle
 - Install anime game as normal
 - `Rm9sbG93IHRoZSBpbnN0cnVjdGlvbnMgYXQ6IGh0dHBzOi8vY29kZWJlcmcub3JnL21rcnN5bTEvamFkZWl0ZQ==`
 
 ## Anime Game
-- Create a new Windows 10 bottle
-
 > [!NOTE]
 > It is recommended to use specific launchers to make the patching process easier.
 
