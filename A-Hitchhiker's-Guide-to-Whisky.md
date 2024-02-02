@@ -75,6 +75,9 @@ There are a lot of questions about which is better, here's an easy chart:
 |Automated Installation|❌|✅|
 |Denuvo Support|❌|✅|
 |EA App Support|❌|✅|
+|Battle.net Support|❌|✅|
+|Ubisoft Connect Support|❌|✅|
+|OOTB GStreamer Support|❌|✅|
 |Wine 9 Support|❌|✅|
 |Proper Technical Support|❌|✅|
 |Future Updates to Wine|❌|✅|
