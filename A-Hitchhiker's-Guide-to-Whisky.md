@@ -75,8 +75,8 @@ There are a lot of questions about which is better, here's an easy chart:
 |Automated Installation|❌|✅|
 |Denuvo Support|❌|✅|
 |EA App Support|❌|✅|
-|Wine 8 Support|❌|✅|
+|Wine 9 Support|❌|✅|
 |Proper Technical Support|❌|✅|
-|Updates to Wine|❌|✅|
+|Future Updates to Wine|❌|✅|
 
 TLDR; CrossOver supports more apps than Whisky, and provides a more seamless user experience when Wine doesn't want to work out of the box. Which ever is best will depend on your needs and use case. 
