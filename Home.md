@@ -1,5 +1,3 @@
-## Welcome to the Whisky Wiki!
+# Wiki Site
 
-Get started quickly with our [easy-to-follow quick-start guide](https://github.com/IsaacMarovitz/Whisky/wiki/A-Hitchhiker's-Guide-to-Whisky).
-
-Check the [Game Support page](https://github.com/IsaacMarovitz/Whisky/wiki/Game-Support) if you're looking for help with a specific game.
+Please see https://docs.getwhisky.app for Setup and Game Support details.
